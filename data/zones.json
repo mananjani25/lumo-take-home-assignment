@@ -1,0 +1,44 @@
+[
+  {
+    "zone_id": "zone-001",
+    "floor_id": "floor-1",
+    "name": "North Corridor",
+    "type": "common",
+    "polygon": [[5, 15], [25, 15], [25, 35], [5, 35]]
+  },
+  {
+    "zone_id": "zone-002",
+    "floor_id": "floor-1",
+    "name": "MRI Room A",
+    "type": "work",
+    "polygon": [[35, 25], [55, 25], [55, 45], [35, 45]]
+  },
+  {
+    "zone_id": "zone-003",
+    "floor_id": "floor-1",
+    "name": "CT Suite",
+    "type": "work",
+    "polygon": [[60, 30], [75, 30], [75, 55], [60, 55]]
+  },
+  {
+    "zone_id": "zone-004",
+    "floor_id": "floor-1",
+    "name": "Supply Closet",
+    "type": "restricted",
+    "polygon": [[5, 40], [15, 40], [15, 55], [5, 55]]
+  },
+  {
+    "zone_id": "zone-005",
+    "floor_id": "floor-2",
+    "name": "Imaging Lab",
+    "type": "work",
+    "polygon": [[10, 10], [50, 10], [50, 40], [10, 40]]
+  },
+  {
+    "zone_id": "zone-006",
+    "floor_id": "floor-2",
+    "name": "Equipment Room",
+    "type": "restricted",
+    "polygon": [[55, 15], [70, 15], [70, 35], [55, 35]]
+  }
+]

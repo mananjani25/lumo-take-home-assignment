@@ -1,0 +1,42 @@
+[
+  {
+    "actor_id": "tech-001",
+    "name": "Maria Chen",
+    "x": 15.2,
+    "y": 25.8,
+    "floor_id": "floor-1",
+    "last_seen": "2026-02-26T14:23:15Z",
+    "current_zone_id": "zone-001",
+    "current_zone_name": "North Corridor"
+  },
+  {
+    "actor_id": "tech-002",
+    "name": "James Wilson",
+    "x": 45.6,
+    "y": 35.2,
+    "floor_id": "floor-1",
+    "last_seen": "2026-02-26T14:22:48Z",
+    "current_zone_id": "zone-002",
+    "current_zone_name": "MRI Room A"
+  },
+  {
+    "actor_id": "tech-003",
+    "name": "Sarah Kim",
+    "x": 62.1,
+    "y": 42.5,
+    "floor_id": "floor-1",
+    "last_seen": "2026-02-26T14:24:02Z",
+    "current_zone_id": "zone-003",
+    "current_zone_name": "CT Suite"
+  },
+  {
+    "actor_id": "tech-004",
+    "name": "David Brown",
+    "x": 35.8,
+    "y": 28.4,
+    "floor_id": "floor-2",
+    "last_seen": "2026-02-26T14:21:33Z",
+    "current_zone_id": "zone-005",
+    "current_zone_name": "Imaging Lab"
+  }
+]

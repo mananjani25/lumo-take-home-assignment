@@ -1,0 +1,54 @@
+[
+  {
+    "alert_id": "alert-001",
+    "type": "restricted_zone_breach",
+    "title": "Unauthorized access to Equipment Room",
+    "actor_id": "tech-004",
+    "actor_name": "David Brown",
+    "zone_id": "zone-006",
+    "zone_name": "Equipment Room",
+    "occurred_at": "2026-02-26T14:18:45Z",
+    "acknowledged": false
+  },
+  {
+    "alert_id": "alert-002",
+    "type": "sla_risk",
+    "title": "Work order approaching deadline",
+    "actor_id": "tech-001",
+    "actor_name": "Maria Chen",
+    "work_order_id": "wo-123",
+    "occurred_at": "2026-02-26T14:15:22Z",
+    "acknowledged": false
+  },
+  {
+    "alert_id": "alert-003",
+    "type": "missing_signal",
+    "title": "Signal lost for extended period",
+    "actor_id": "tech-002",
+    "actor_name": "James Wilson",
+    "last_seen": "2026-02-26T13:45:12Z",
+    "occurred_at": "2026-02-26T14:05:12Z",
+    "acknowledged": true
+  },
+  {
+    "alert_id": "alert-004",
+    "type": "restricted_zone_breach",
+    "title": "Multiple entries to Supply Closet",
+    "actor_id": "tech-003",
+    "actor_name": "Sarah Kim",
+    "zone_id": "zone-004",
+    "zone_name": "Supply Closet",
+    "occurred_at": "2026-02-26T14:20:05Z",
+    "acknowledged": false
+  },
+  {
+    "alert_id": "alert-005",
+    "type": "sla_risk",
+    "title": "Overdue maintenance task",
+    "actor_id": "tech-002",
+    "actor_name": "James Wilson",
+    "work_order_id": "wo-087",
+    "occurred_at": "2026-02-26T14:10:30Z",
+    "acknowledged": false
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "asset_id": "asset-001",
+    "floor_id": "floor-1",
+    "x": 45.0,
+    "y": 35.0,
+    "name": "MRI-1"
+  },
+  {
+    "asset_id": "asset-002",
+    "floor_id": "floor-1",
+    "x": 67.5,
+    "y": 42.5,
+    "name": "CT-1"
+  },
+  {
+    "asset_id": "asset-003",
+    "floor_id": "floor-2",
+    "x": 30.0,
+    "y": 25.0,
+    "name": "MRI-2"
+  }
+]
